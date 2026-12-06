@@ -1,0 +1,43 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier (p01-p48)."
+  },
+  "sex": {
+    "Description": "Biological sex.",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "age": {
+    "Description": "Age in years.",
+    "Units": "years"
+  },
+  "height_cm": {
+    "Description": "Standing height.",
+    "Units": "cm"
+  },
+  "body_mass_kg": {
+    "Description": "Body mass.",
+    "Units": "kg"
+  },
+  "handedness": {
+    "Description": "Self-reported handedness."
+  },
+  "tmt_nbwt_01": {
+    "Description": "Trail Making Test Part A connections count in NBWT run 01."
+  },
+  "tmt_nbwt_02": {
+    "Description": "Trail Making Test Part A connections count in NBWT run 02."
+  },
+  "tmt_wbwt_01": {
+    "Description": "Trail Making Test Part A connections count in WBWT run 01."
+  },
+  "tmt_wbwt_02": {
+    "Description": "Trail Making Test Part A connections count in WBWT run 02."
+  },
+  "duration_hours": {
+    "Description": "Total 100 Hz motion capture recording duration across trials.",
+    "Units": "h"
+  }
+}

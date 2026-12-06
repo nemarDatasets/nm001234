@@ -1,0 +1,13 @@
+{
+  "TaskName": "nbnt",
+  "TaskDescription": "Standing upright on a solid force plate without the Trail Making Test (NBNT).",
+  "Manufacturer": "Motion Analysis Corporation",
+  "ManufacturersModelName": "Kestral 4200 12-camera system",
+  "SamplingFrequency": 100,
+  "MotionChannelCount": 120,
+  "MISCChannelCount": 40,
+  "TrackedPointsCount": 40,
+  "TrackingSystemName": "MotionAnalysis",
+  "RecordingDuration": 300.0,
+  "RecordingType": "continuous"
+}
