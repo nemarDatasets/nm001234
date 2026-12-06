@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Madhur Mangalam": {
+      "orcid": "0000-0001-6369-0414"
+    },
+    "Mahsa Barfi": {},
+    "Theodore Deligiannis": {
+      "orcid": "0009-0009-9964-6664"
+    },
+    "Brian Schlattmann": {
+      "orcid": "0009-0007-2440-1238"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28166939.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-05642-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001234",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001234",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A multimodal biomechanical and eye-tracking dataset of suprapostural coordination in healthy young adults",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "resource_type_specific": "Motion Dataset",
+  "sizes": [
+    "11.34 GB (378 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A BIDS Motion conversion of a multimodal dataset on suprapostural coordination in 48 healthy young adults aged 19 to 35. It contains 100 Hz 3D retroreflective marker trajectories from 384 trials of standing on a solid surface or a mediolateral wobble board, with and without a laser-pointer Trail Making Test Part A. Demographics and Trail Making Test scores are provided in participants.tsv.",
+  "methods_description": "Marker trajectories were recorded with a 12-camera Motion Analysis Kestral 4200 optical motion capture system at 100 Hz, tracking 40 markers/reference points. Each participant completed 8 trials: 2 runs each of four conditions (no wobble board or wobble board, with or without the Trail Making Test). The source marker position text files were converted to BIDS motion TSV files with channels and JSON sidecars.",
+  "keywords": [
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "Postural Balance",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "Trail Making Test"
+    },
+    {
+      "term": "wobble board"
+    },
+    {
+      "term": "biomechanics"
+    },
+    {
+      "term": "BIDS Motion"
+    }
+  ],
+  "source_hash": "cdd0efa4cdd71271247f92bc17aff0953546b5faa60171ed866b912fc907b14c"
+}
