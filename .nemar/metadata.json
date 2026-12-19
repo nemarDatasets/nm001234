@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A multimodal biomechanical and eye-tracking dataset of suprapostural coordination in healthy young adults",
-  "description": "This BIDS Motion dataset provides 100 Hz 3D retroreflective marker trajectories from 48 healthy young adults (384 trials, about 32 hours) performing suprapostural standing tasks. Participants stood on a solid surface or a mediolateral wobble board, with or without a laser-pointer Trail Making Test Part A. Demographics and Trail Making Test scores are included to support studies of postural-cognitive-visual coordination.",
-  "methods_description": "Marker positions were recorded with a 12-camera Motion Analysis Kestral 4200 optical motion capture system at 100 Hz, tracking 40 markers or reference points. Each participant completed 8 trials across four conditions: no wobble board without Trail Making Test, no wobble board with Trail Making Test, wobble board without Trail Making Test, and wobble board with Trail Making Test. Original marker tables were converted to BIDS Motion format.",
+  "description": "This BIDS Motion dataset provides 100 Hz 3D retroreflective marker trajectories from 48 healthy young adults (aged 19-35) performing suprapostural standing tasks. Participants stood on a solid surface or a mediolateral wobble board, with or without a laser-pointer Trail Making Test Part A, giving 384 trials in total. Demographics and Trail Making Test scores are included in participants.tsv.",
+  "methods_description": "Marker trajectories were recorded with a 12-camera Motion Analysis Kestral 4200 optical motion capture system at 100 Hz, tracking 40 markers and reference points. Each participant completed 8 trials: 2 runs of each of four conditions (no wobble board or wobble board, each with or without the Trail Making Test). The original text files were converted to BIDS Motion format, with positions in meters and marker-visibility indicator channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,26 +23,24 @@
       "term": "motion capture"
     },
     {
-      "term": "Posture",
+      "term": "posture"
+    },
+    {
+      "term": "Postural Balance",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011187"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
     },
     {
-      "term": "eye tracking"
+      "term": "suprapostural task"
     },
     {
-      "term": "suprapostural coordination"
-    },
-    {
-      "term": "Trail Making Test",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014145"
+      "term": "Trail Making Test"
     },
     {
       "term": "wobble board"
     },
     {
-      "term": "biomechanics"
+      "term": "eye tracking"
     }
   ],
   "related_identifiers": [
@@ -78,7 +76,8 @@
   "formats": [
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "0df6b53e5756ecc00abb7288df60c7c79950ca2c4242bdf71c3b68da35bfac32"
+  "source_hash": "94e98bbbe5776ea423ff0807b6fe0820dc3ac958415ba2de044fc5196976a4a8"
 }
