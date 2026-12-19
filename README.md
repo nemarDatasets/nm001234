@@ -20,3 +20,7 @@ Forty-eight healthy young adults aged 19 to 35 years participated after providin
 
 ## Conversion Notes
 - Converted `markerPosition/*.txt` comma-separated tables to headerless tab-separated BIDS `*_motion.tsv` (`LATENCY` in seconds, 3D `POS` channels in meters, and `MISC` marker-visibility indicator `*_e` channels) with companion `*_channels.tsv` and `*_motion.json` sidecars.
+
+## Included Modalities
+
+This BIDS conversion includes only the **BIDS motion recordings** (`*_motion.tsv`). Eye tracking, force measurements, and other non-motion modalities from the broader upstream release were omitted.

@@ -1,5 +1,6 @@
-1.0.1 2026-12-15
+1.0.1 2026-12-19
   - Verified committed identifier screen (no-recordings, clean) and BIDS metadata for publication.
 
 1.0.0 2026-12-11
   - Converted 48-participant (384 trials) 100 Hz 3D markerPosition recordings from Figshare doi:10.6084/m9.figshare.28166939.v1 (CC-BY-4.0) to BIDS Motion.
+  - Clarified that only BIDS motion recordings are included and eye tracking/force streams were omitted.
