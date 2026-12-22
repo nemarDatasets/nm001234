@@ -42,4 +42,4 @@ sub-p01/ ... sub-p48/
     sub-pXX_task-<nbnt|nbwt|wbnt|wbwt>_tracksys-MotionAnalysis_run-<01|02>_channels.tsv
 ```
 
-Each of the 48 participant directories contains one `sub-pXX_scans.tsv` file at its root (`acq_time = n/a`) and 8 motion recordings (384 total) in `motion/`. There are no `*_events.tsv`, `derivatives/`, `sourcedata/`, or `code/` directories in this deposit.
+Each of the 48 participant directories contains one `sub-pXX_scans.tsv` file at its root (`acq_time = n/a`) and 8 motion recordings (384 total) in `motion/`. No event tables (`*_events.tsv`), derivatives, sourcedata, or conversion code directories are included in this deposit.

@@ -1,3 +1,6 @@
+1.0.4	2026-12-22
+	- Clarify absence of event tables, derivatives, sourcedata, and code directories in README.md without trailing slash paths; bump Version to 1.0.4.
+
 1.0.3	2026-12-22
 	- Added official CC-BY-4.0 LICENSE file, pinned SourceDatasets[0].Version to "1", documented per-recording channel count (161: 1 LATENCY + 120 POS + 40 MISC) and Directory layout (including sub-pXX_scans.tsv) in README.md, normalized CHANGES tab formatting, and bumped Version to 1.0.3.
 
