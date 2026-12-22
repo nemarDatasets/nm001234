@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001234-blue)](https://doi.org/10.82901/nemar.nm001234)
+
 # A multimodal biomechanical and eye-tracking dataset of suprapostural coordination in healthy young adults
 
 Source repository: https://springernature.figshare.com/articles/dataset/A_multimodal_biomechanical_and_eye-tracking_dataset_of_suprapostural_coordination_in_healthy_young_adults/28166939 (DOI: 10.6084/m9.figshare.28166939.v1, version 1). Licence: CC-BY-4.0 (official text in `LICENSE`).
